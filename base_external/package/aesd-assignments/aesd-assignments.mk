@@ -6,7 +6,7 @@
 
 # commit hash that contains the driver, server changes and start scripts
 # (must be pushed to GitHub first)
-AESD_ASSIGNMENTS_VERSION = 1823c22
+AESD_ASSIGNMENTS_VERSION = eebf237
 
 # Note: Be sure to reference the *ssh* repository URL here (not https) to work properly
 # with ssh keys and the automated build/test system.
